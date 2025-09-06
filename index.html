@@ -25,27 +25,33 @@
                 <div class="form-control-section">
                     <div class="first-name-section">
                         <label id="first-name" class="input-label" for="first-name">First Name</label>
-                        <input type="text" id="first-name" name="first-name">
+                        <input required autofocus type="text" id="first-name" name="first-name">
+                        <span class="first-name error-message"></span>
                     </div>
                     <div class="last-name-section">
                         <label id="last-name" class="input-label" for="last-name">Last Name</label>
-                        <input type="text" id="last-name" name="last-name">
+                        <input required type="text" id="last-name" name="last-name">
+                        <span class="last-name error-message"></span>
                     </div>
                     <div class="email-section">
                         <label id="email" class="input-label" for="email">Email</label>
-                        <input type="email" id="email" name="email">
+                        <input required type="email" id="email" name="email">
+                        <span class="email error-message"></span>
                     </div>
                     <div class="phone-number-section">
                         <label id="phone-number" class="input-label" for="phone-number">Phone Number</label>
-                        <input type="tel" id="phone-number" name="phone-number">
+                        <input required type="tel" id="phone-number" name="phone-number">
+                        <span class="phone-number error-message"></span>
                     </div>
                     <div class="password-section">
                         <label id="password" class="input-label" for="password">Password</label>
-                        <input type="password" id="password" name="password">
+                        <input required type="password" id="password" name="password">
+                        <span class="password error-message"></span>
                     </div>
                     <div class="password-confirmation-section">
                         <label id="password-confirmation" class="input-label" for="password-confirmation">Password Confirmation</label>
-                        <input type="password" id="password-confirmation" name="password-confirmation">
+                        <input required type="password" id="password-confirmation" name="password-confirmation">
+                        <span class="password-confirmation error-message"></span>
                     </div>
                 </div>
                 <div class="submit-section">
@@ -61,5 +67,6 @@
             <span class="github-name">Mofris</span>
         </a>
     </footer>
+    <script src="./script.js"></script>
 </body>
 </html>
